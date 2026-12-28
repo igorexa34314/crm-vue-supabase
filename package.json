@@ -43,7 +43,7 @@
 		"vuetify-birthdaypicker": "^0.1.0"
 	},
 	"devDependencies": {
-		"@fontsource/roboto": "^5.3.1",
+		"@fontsource/roboto": "^6.0.1",
 		"@iconify-json/mdi": "^1.2.3",
 		"@intlify/unplugin-vue-i18n": "^11.2.9",
 		"@pinia/colada-devtools": "^2.1.0",
